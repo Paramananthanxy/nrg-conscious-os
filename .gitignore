@@ -1,0 +1,61 @@
+# Environment
+.env
+config.json
+config.example.json
+credentials.json
+token.json
+gmail_token.json
+
+# Personal Data
+memory.json
+identity.json
+idle_thoughts.json
+graph.json
+neural_timeline.json
+tasks.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+logs/
+
+# Models
+models/vosk-model-*
+
+# UI
+ui/node_modules/
+ui/dist/
